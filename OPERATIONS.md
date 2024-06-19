@@ -1,11 +1,9 @@
-# VOYAGE LENGTH
-ALWAYS USE THE NAV COMPUTER to compute the jump line.
+# JUMP POINT CALCULATION
+ALWAYS USE THE NAV COMPUTER TO COMPUTE THE JUMP LINE.
 
-An estimate of travel time ($V$) can be computed manually using this procedure. These will produce safe approximations based on categories each factor (i.e. spectral class, diameter, acceleration, orbital position, etc.)
+Estimated travel time ($V$) can be computed manually using this procedure. These will produce safe approximations based on categories each factor (i.e. spectral class, diameter, acceleration, orbital position, etc.)
 
-DO NOT EXCEED the specified limits when using this procedure.
-
-ALWAYS USE THE NAV COMPUTER to compute the jump line.
+DO NOT EXCEED specified limits when using this procedure.
 
 $V=f(a_1)+T+f(a_2)$
  
