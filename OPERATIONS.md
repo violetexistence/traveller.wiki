@@ -1,6 +1,13 @@
 # VOYAGE LENGTH
+ALWAYS USE THE NAV COMPUTER to compute the jump line.
 
-$f(a_1)+T+f(a_2)$
+An estimate of travel time ($V$) can be computed manually using this procedure. These will produce safe approximations based on categories each factor (i.e. spectral class, diameter, acceleration, orbital position, etc.)
+
+DO NOT EXCEED the specified limits when using this procedure.
+
+ALWAYS USE THE NAV COMPUTER to compute the jump line.
+
+$V=f(a_1)+T+f(a_2)$
  
  $T$
  > 168 hours (+/- 10%)
@@ -15,9 +22,7 @@ $f$
 > Applied to time (max) to get time adjusted for project positions of astral bodies.
 > Repeat this for both origin and destination.
 ## compute_jump_type
-Under normal conditions, ALWAYS USE THE NAV COMPUTER to compute the jump line.
-
-If the nav computer is not operational or if extraordinary circumstances dictate the nav computer should not be used, use the **Jump-Point Masking Table** to calculate.
+Compute $a$ using Jump-Point Masking Table. 
 
 ![jump point masking table](https://github.com/violetexistence/traveller/blob/main/images/jump_point_masking_table.png)
 ### :free_jump
