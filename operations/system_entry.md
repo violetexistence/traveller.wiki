@@ -4,7 +4,7 @@ The concept of masking is based on the 100D limit when operating a jump drive. I
 
 A "masked jump" is one that occurs when the system primary's 100D limit masks all direct lines to your destination. If the direct line to the destination is not masked, go to "free jump".
 
-![diagram-a](../images/jump_masking.png)
+![diagram-a](https://github.com/violetexistence/traveller/blob/main/images/jump_masking.png)
 
 # COMPUTE JUMP
 Under normal conditions, USE THE NAV COMPUTER to compute the jump line.
