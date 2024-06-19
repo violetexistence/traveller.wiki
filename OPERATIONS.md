@@ -1,9 +1,13 @@
 # JUMP POINT CALCULATION
 ALWAYS USE THE NAV COMPUTER TO COMPUTE THE JUMP LINE.
 
-Estimated travel time ($V$) can be computed manually using this procedure. These will produce safe approximations based on categories each factor (i.e. spectral class, diameter, acceleration, orbital position, etc.)
+Estimated travel time ($V$) can be computed manually. Procedures will produce safe approximations based on categorized quantities for certain factors:
+* spectral class
+* diameter
+* acceleration
+* orbital position
 
-DO NOT EXCEED specified limits when using this procedure.
+DO NOT EXCEED specified limits when using these procedures.
 
 $V=f(a_1)+T+f(a_2)$
  
