@@ -1,6 +1,8 @@
 # JUMP POINT CALCULATION
 ALWAYS USE THE NAV COMPUTER TO COMPUTE THE JUMP LINE.
 
+![jump masking](https://github.com/violetexistence/traveller/blob/main/images/jump_masking.png)
+
 Estimated travel time ($V$) can be computed manually. Procedures will produce safe approximations based on categorized quantities for certain factors:
 * spectral class
 * diameter
